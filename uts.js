@@ -7,7 +7,7 @@ class Employee{
     }
     calculateCuti(jumlahHari){
         if (jumlahHari < this.maxCuti()){
-            return console.log(`Cuti anda diterima, selama ${jumlahHari} hari.`);
+            return console.log(`${this.name} anda diterima, selama ${jumlahHari} hari.`);
         } else {
             return console.log(`Kuota anda tidak cukup untuk mengajukan cuti ini.`);
         }
@@ -16,7 +16,7 @@ class Employee{
 
 class CutiTahunan extends Employee{
     constructor(name) {
-        super(name);
+        super(name = "Cuti Tahunan");
     }
     maxCuti() {
         return 12;
@@ -25,7 +25,7 @@ class CutiTahunan extends Employee{
 
 class cutiSakit extends Employee{
     constructor(name) {
-        super(name);
+        super(name = "Cuti Sakit");
     }
     maxCuti() {
         return 2;
@@ -33,8 +33,8 @@ class cutiSakit extends Employee{
 }
 
 class CutiMelahirkan extends Employee{
-        constructor(name) {
-        super(name);
+    constructor(name) {
+        super(name = "Cuti Melahirkan");
     }
     maxCuti() {
         return 90;
